@@ -49,7 +49,22 @@ body {
   letter-spacing: -0.02em;
   color: var(--ink);
   max-width: 900px;
-  margin: 0 auto 1.45rem;
+  margin: 0 auto 0.85rem;
+}
+
+.hero-authors {
+  font-size: 0.98rem;
+  color: var(--ink);
+  font-weight: 500;
+  margin: 0 auto 1.35rem;
+}
+
+.hero-affil {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.86rem;
+  color: var(--muted);
+  font-weight: 400;
 }
 
 .btn-row {
@@ -354,6 +369,31 @@ body {
   flex: 1;
   accent-color: var(--ink);
   cursor: pointer;
+}
+
+/* BibTeX Section */
+.bibtex-section {
+  padding-top: 2.2rem;
+  padding-bottom: 3.4rem;
+}
+
+.bibtex-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.9rem;
+}
+
+.bibtex-block {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem 1.2rem;
+  overflow-x: auto;
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--ink);
 }
 
 @media (max-width: 820px) {

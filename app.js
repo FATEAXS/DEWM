@@ -65,4 +65,19 @@
 
     setCurtain(50);
   }
+
+  /* Copy BibTeX button */
+  const copyBibBtn = document.getElementById('copyBibBtn');
+  const bibtexCode = document.getElementById('bibtexCode');
+  if (copyBibBtn && bibtexCode) {
+    copyBibBtn.addEventListener('click', () => {
+      const text = bibtexCode.innerText.trim();
+      navigator.clipboard.writeText(text).then(() => {
+        copyBibBtn.textContent = 'Copied';
+        setTimeout(() => {
+          copyBibBtn.textContent = 'Copy';
+        }, 1600);
+      });
+    });
+  }
 })();
