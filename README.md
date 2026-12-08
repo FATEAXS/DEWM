@@ -13,7 +13,7 @@ Ke Luo, Wei Zhai\*, Yang Cao\* — University of Science and Technology of China
 ## Updates
 
 - **2026-12**: Paper available on [arXiv (2612.09639)](https://arxiv.org/abs/2612.09639) and [project page](https://fateaxs.github.io/DEWM/) online.
-- **2026-12**: `EventManip` split manifest (`splits/eventmanip_splits.json`) and held-out evaluation suites (`CF-Branch`, `100Hz-Test`, `1600Hz-Val`) released on [Hugging Face](https://huggingface.co/datasets/kkkkdddd/EventManip). Full training shards and code will be released upon acceptance.
+- **2026-12**: Full `EventManip` dataset (1,823 conditions / 9,115 five-threshold streams) released on [Hugging Face](https://huggingface.co/datasets/kkkkdddd/EventManip), with split manifest in `splits/eventmanip_splits.json`. Code will be released upon acceptance.
 
 ## EventManip Dataset
 
@@ -23,11 +23,11 @@ Ke Luo, Wei Zhai\*, Yang Cao\* — University of Science and Technology of China
 
 ### Splits
 
-| Split | Subsets | Conditions | Paired Streams (5× C) | Status |
+| Split | Subsets | Conditions | Paired Streams (5× C) | Archives |
 | :--- | :--- | :---: | :---: | :--- |
-| Train | `100Hz-Train` (983), `1600Hz-Train` (396) | 1,379 | 6,895 | Coming soon |
-| Val | `100Hz-Val` (123), `1600Hz-Val` (16) | 139 | 695 | `1600Hz-Val` available |
-| Test | `100Hz-Test` (123), `1600Hz-Test` (83), `CF-Branch` (33×3) | 305 | 1,525 | `100Hz-Test`, `CF-Branch` available |
+| Train | `100Hz-Train` (983), `1600Hz-Train` (396) | 1,379 | 6,895 | `train_100hz_part{1..5}.tar`, `train_1600hz_part{1..4}.tar` |
+| Val | `100Hz-Val` (123), `1600Hz-Val` (16) | 139 | 695 | `val_100hz.tar`, `val_1600hz.tar` |
+| Test | `100Hz-Test` (123), `1600Hz-Test` (83), `CF-Branch` (33×3) | 305 | 1,525 | `test_100hz.tar`, `test_1600hz.tar`, `cf_branch.tar` |
 | **Total** | **11 Tasks + 24 YCB Objects** | **1,823** | **9,115** | Manifest: `splits/eventmanip_splits.json` |
 
 ### Download
