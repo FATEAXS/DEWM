@@ -54,11 +54,11 @@ We introduce the **EventManip** benchmark and the **Disentangled Event World Mod
 
 | Benchmark / Regime | Metric | Best External Baseline | **DEWM (Ours)** | Improvement |
 | :--- | :--- | :---: | :---: | :---: |
-| **`100Hz-Test`** ($n=123$) | Position RMSE / Unseen-$C$ Drift | 6.76 / 0.66 cm | **6.13 / 0.29 cm** | **2.3–3.4× lower drift** |
-| **`CF-Branch`** ($n=33 \times 3$) | Branch RMSE / Shift / Cont.–Rel. Rank | 8.50 / 1.23 cm / 98.0% | **8.15 / 0.22 cm / 100.0%** | **5–11× lower shift** |
-| **`1600Hz-HeldGrp` / `AllObj`** | Unseen-$C$ Drift (24 YCB objects) | 0.79 / 0.86 cm | **0.34 / 0.38 cm** | **>2× lower drift** |
+| **`100Hz-Test`** (n=123) | Position RMSE / Unseen-C Drift | 6.76 / 0.66 cm | **6.13 / 0.29 cm** | **2.3–3.4× lower drift** |
+| **`CF-Branch`** (n=33 × 3) | Branch RMSE / Shift / Cont.–Rel. Rank | 8.50 / 1.23 cm / 98.0% | **8.15 / 0.22 cm / 100.0%** | **5–11× lower shift** |
+| **`1600Hz-HeldGrp` / `AllObj`** | Unseen-C Drift (24 YCB objects) | 0.79 / 0.86 cm | **0.34 / 0.38 cm** | **>2× lower drift** |
 | **Real `EVIMO2` (Prophesee Gen3)** | Noise / Thinning 3D Object Drift | 3.02 / 5.31 cm | **1.33 / 1.59 cm** | **>2× lower drift** |
-| **Closed-Loop `PushCube-v1`** | Final Dist. / Success / Cross-$C$ Drift | 5.43 cm / 91.7% / 3.57 cm | **4.97 cm / 92.2% / 3.05 cm** | **23–27% lower drift** |
+| **Closed-Loop `PushCube-v1`** | Final Dist. / Success / Cross-C Drift | 5.43 cm / 91.7% / 3.57 cm | **4.97 cm / 92.2% / 3.05 cm** | **23–27% lower drift** |
 
 ---
 
@@ -76,7 +76,7 @@ We introduce the **EventManip** benchmark and the **Disentangled Event World Mod
 
 ### Benchmark Splits
 
-| Split | Cadence | Trajectories / Conditions | Paired Streams (5× $C$) | Role |
+| Split | Cadence | Trajectories / Conditions | Paired Streams (5× C) | Role |
 | :--- | :---: | :---: | :---: | :--- |
 | **Train** (`100Hz` + `1600Hz`) | 100 / 1600 Hz | 1,379 | 6,895 | Training on $C_{\text{train}} = \{0.1125, 0.15, 0.225\}$ |
 | **Validation** (`100Hz-Val` + `1600Hz-Val`) | 100 / 1600 Hz | 139 | 695 | Model selection across all 5 thresholds |
